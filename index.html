@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Recipe | Taste the Inspiration</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-success" href="#">Food<span class="text-warning">Recipe</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+          <li class="nav-item"><a href="#categories" class="nav-link">Categories</a></li>
+          <li class="nav-item"><a href="#recipes" class="nav-link">Recipes</a></li>
+          <li class="nav-item"><a href="#testimonials" class="nav-link">Testimonials</a></li>
+        </ul>
+        <a href="#" class="btn btn-warning ms-3">Join Now</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero d-flex align-items-center">
+    <div class="container text-center text-white">
+      <h1 class="display-4 fw-bold">Cook, Share, and Enjoy!</h1>
+      <p class="lead">Discover thousands of delicious recipes from around the world.</p>
+      <a href="#recipes" class="btn btn-success btn-lg">Explore Recipes</a>
+    </div>
+  </section>
+
+  <!-- Categories Section -->
+  <section id="categories" class="py-5">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-4">Explore Categories</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="category-card p-4 shadow-sm">
+            <img src="https://cdn-icons-png.flaticon.com/512/1046/1046784.png" width="80">
+            <h5 class="mt-3">Breakfast</h5>
+            <p>Start your day with energy-packed meals.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="category-card p-4 shadow-sm">
+            <img src="https://cdn-icons-png.flaticon.com/512/1046/1046874.png" width="80">
+            <h5 class="mt-3">Lunch</h5>
+            <p>Enjoy hearty and delicious lunch recipes.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="category-card p-4 shadow-sm">
+            <img src="https://cdn-icons-png.flaticon.com/512/1046/1046786.png" width="80">
+            <h5 class="mt-3">Dinner</h5>
+            <p>Relax with flavorful dinner ideas for the family.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Recipes -->
+  <section id="recipes" class="py-5 bg-light">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-4">Popular Recipes</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card shadow-sm h-100">
+            <img src="https://images.unsplash.com/photo-1604908177571-6e9b1c7e6f91" class="card-img-top" alt="recipe">
+            <div class="card-body">
+              <h5 class="card-title">Grilled Chicken</h5>
+              <p class="card-text">Juicy grilled chicken with herbs and spices.</p>
+              <a href="#" class="btn btn-success">View Recipe</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card shadow-sm h-100">
+            <img src="https://images.unsplash.com/photo-1565958011705-44e211a9fbb4" class="card-img-top" alt="recipe">
+            <div class="card-body">
+              <h5 class="card-title">Pasta Carbonara</h5>
+              <p class="card-text">Creamy and rich pasta with parmesan and bacon.</p>
+              <a href="#" class="btn btn-success">View Recipe</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card shadow-sm h-100">
+            <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0" class="card-img-top" alt="recipe">
+            <div class="card-body">
+              <h5 class="card-title">Fruit Salad</h5>
+              <p class="card-text">Fresh, sweet, and healthy fruit combinations.</p>
+              <a href="#" class="btn btn-success">View Recipe</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="py-5">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-4">What People Say</h2>
+      <div class="row justify-content-center g-4">
+        <div class="col-md-4">
+          <div class="testimonial p-4 shadow-sm">
+            <p>"This website changed my cooking life! So many recipes to try."</p>
+            <h6 class="mt-3 fw-bold text-success">— Sarah Johnson</h6>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="testimonial p-4 shadow-sm">
+            <p>"Simple UI, easy navigation, and very helpful for beginners!"</p>
+            <h6 class="mt-3 fw-bold text-success">— Kevin Lee</h6>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-4">
+    <p>© 2025 FoodRecipe. All rights reserved.</p>
+  </footer>
+
+  <!-- Scroll to top button -->
+  <button id="scrollTopBtn" class="btn btn-success rounded-circle">
+    ↑
+  </button>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>
